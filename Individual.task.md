@@ -1,1 +1,1 @@
-Vatanieva.на github.ИО/Picture.png
+Vatanieva.на github.io/Picture.png
