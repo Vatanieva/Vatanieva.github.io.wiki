@@ -14,5 +14,5 @@ M1 – общий поток оборудования
 Дополнить модель данными для использования диаграммы деятельности (с плавательными дорожками)
 
 Решение
-
-![](https://github.com/Vatanieva/Vatanieva.github.io/blob/master/Picture.png)
+Vatanieva.на github.ИО/Diag.jpg
+![](https://github.com/Vatanieva/Vatanieva.github.io/blob/master/Diag.jpg)
