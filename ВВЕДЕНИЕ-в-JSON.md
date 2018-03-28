@@ -38,6 +38,7 @@ XML (eXtensible Markup Language) позволяет хранить данные 
 ## Сравнение два файла: они содержат одинаковые данные, но первый написан в формате XML, а второй в JSON.
 
 ###  users.xml 
+(
 <users>
   <user>
   <username> John</username> <location>London</location>
@@ -52,7 +53,7 @@ XML (eXtensible Markup Language) позволяет хранить данные 
   <username>Jamie</username> <location>Berlin</location>
   </user>
 </users>
-
+)
 ### users.json
 {"users": [
 
