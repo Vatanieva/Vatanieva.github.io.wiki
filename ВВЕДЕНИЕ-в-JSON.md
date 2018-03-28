@@ -39,30 +39,8 @@ XML (eXtensible Markup Language) позволяет хранить данные 
 
 ###  users.xml 
 ![](https://github.com/Vatanieva/Vatanieva.github.io/blob/master/Picture1.png)
-<users>
-  <user>
-  <username> John</username> <location>London</location>
-  </user> 
-  <user>
-  <username>Jesse</username> <location>Washington</location>
-  </user>
-  <user>
-  <username>Drew</username> <location>Paris</location>
-  </user>
-  <user>
-  <username>Jamie</username> <location>Berlin</location>
-  </user>
-</users>
 
 ### users.json
 ![](https://github.com/Vatanieva/Vatanieva.github.io/blob/master/Picture2.png)
-{"users": [
-
-{"username" : "John", "location" : "London"},
-{"username" : "Jesse", "location" : "Washington"},
-{"username" : "Drew", "location" : "Paris"},
-{"username" : "JamieMantisShrimp", "location" : "Berlin"}
-
-] }
 
 JSON – очень компактный формат, и он не требует такого количества тегов, как XML. Кроме того, XML, в отличие от JSON, не поддерживает массивы.
