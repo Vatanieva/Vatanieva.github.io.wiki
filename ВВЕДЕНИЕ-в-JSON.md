@@ -38,7 +38,7 @@ XML (eXtensible Markup Language) позволяет хранить данные 
 ## Сравнение два файла: они содержат одинаковые данные, но первый написан в формате XML, а второй в JSON.
 
 ###  users.xml 
-
+![](https://github.com/Vatanieva/Vatanieva.github.io/blob/master/Picture1.png)
 <users>
   <user>
   <username> John</username> <location>London</location>
@@ -55,6 +55,7 @@ XML (eXtensible Markup Language) позволяет хранить данные 
 </users>
 
 ### users.json
+![](https://github.com/Vatanieva/Vatanieva.github.io/blob/master/Picture2.png)
 {"users": [
 
 {"username" : "John", "location" : "London"},
